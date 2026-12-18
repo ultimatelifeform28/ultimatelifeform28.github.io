@@ -1,4 +1,5 @@
-# Developer Portfolio Starter KIT
+# Jacorey lasane | Developer Portfolio
+https://ultimatelifeform28.github.io/#home
 
 This repository contains the starter files for your GitHub Pages portfolio.
 
