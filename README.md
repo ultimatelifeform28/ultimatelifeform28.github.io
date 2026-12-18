@@ -1,4 +1,4 @@
-# Student Developer Portfolio Starter
+# Developer Portfolio Starter KIT
 
 This repository contains the starter files for your GitHub Pages portfolio.
 
